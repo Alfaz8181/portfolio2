@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Portfolio</title>
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body */
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(to right, #fefcea, #f1da36);
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* Header */
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        /* Navigation */
+        p[align="center"] a {
+            text-decoration: none;
+            color: #2c3e50;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        p[align="center"] a:hover {
+            color: #e67e22;
+        }
+
+        /* Horizontal Line */
+        hr {
+            border: none;
+            border-top: 2px solid #ccc;
+            margin: 20px 0;
+        }
+
+        /* Image alignment (Right side photo) */
+        img[align="right"] {
+            float: right;
+            margin: 0 0 20px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            width: 160px;
+            height: 190px;
+        }
+
+        /* Headings */
+        h2 {
+            color: #34495e;
+            border-left: 5px solid #f39c12;
+            padding-left: 10px;
+            margin: 30px 0 10px;
+        }
+
+        /* Paragraphs */
+        p {
+            margin-bottom: 15px;
+            max-width: 800px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: #fff;
+        }
+
+        td {
+            background-color: #fffdf5;
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        /* Form */
+        form {
+            background-color: #fffef0;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        label {
+            font-weight: 600;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"] {
+            background: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #f39c12;
+        }
+
+        /* Social Links */
+        p a[target="_blank"] {
+            color: #2c3e50;
+            font-weight: bold;
+        }
+
+        p a[target="_blank"]:hover {
+            color: #e67e22;
+        }
+
+        /* Footer */
+        p[align="center"] {
+            text-align: center;
+            font-size: 14px;
+            color: #444;
+            margin-top: 40px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            img[align="right"] {
+                float: none;
+                display: block;
+                margin: 10px auto;
+            }
+
+            table, form {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Title -->
+    <h1 align="center"> My Personal Portfolio </h1>
+
+    <!-- Navigation Links -->
+    <p align="center">
+        <a href="#about">About Me</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#contact">Contact</a>
+    </p>
+    <hr>
+
+    <!-- Photo -->
+    <p><img src="myphoto2.png" alt="My Photo" width="160" height="190" align="right"></p>
+
+    <!-- About Me -->
+    <h2 id="about">About Me</h2>
+    <p>Hello! My name is <b>Alfaz Kaladagi</b>. I am a Computer Science Engineering student who loves coding, problem-solving, and learning new things.</p>
+
+    <!-- Personal and Academic Details -->
+    <h2>Personal and Academic Details</h2>
+    <table border="2" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Detail</th>
+            <th>Information</th>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>Alfaz Kaladagi</td>
+        </tr>
+        <tr>
+            <td>Course</td>
+            <td>B.Tech in CSE</td>
+        </tr>
+        <tr>
+            <td>College</td>
+            <td>Kishkinda University</td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>kaltex.alsa@gmail.com</td>
+        </tr>
+    </table>
+
+    <!-- Skills -->
+    <h2 id="skills">Skills</h2>
+    <ul>
+        <li>HTML Basics</li>
+        <li>Python Programming</li>
+        <li>Teamwork & Problem Solving</li>
+        <li>Java Basics</li>
+    </ul>
+
+    <!-- Projects -->
+    <h2>Projects</h2>
+    <ol>
+        <li>Personal Portfolio Website</li>
+        <li>Railway Reservation System</li>
+        <li>Social Media Website (Alsagram)</li>
+    </ol>
+
+    <!-- Contact -->
+    <h2 id="contact">Contact</h2>
+    <p>If you’d like to get in touch, please fill the form below:</p>
+    <form>
+        <label>Name:</label>
+        <input type="text" name="name"><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"><br>
+
+        <label>Message:</label><br>
+        <textarea rows="4" cols="40"></textarea><br>
+
+        <input type="submit" value="Send">
+    </form>
+
+    <!-- Social Links -->
+    <h2>Social Profiles</h2>
+    <p>
+        <a href="https://www.linkedin.com/in/alfaz-kaladagi-aa955b305/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/Alfaz8181" target="_blank">GitHub</a>
+    </p>
+
+    <hr>
+    <p align="center">&copy; 2025 Alfaz Kaladagi. All Rights Reserved</p>
+
+</body>
+</html>
